@@ -1,0 +1,24 @@
+{
+  "use_brevo": true,
+  "brevo_api_key": "YOUR_BREVO_API_KEY",
+  "from_email": "success@appicsoftwares.in",
+  "from_name": "Appic Softwares",
+  "reply_to": "success@appicsoftwares.in",
+  "subject": "The Buyer Who Almost Said Yes...",
+  "body": "",
+  "body_template_path": "real_estate.txt",
+  "body_html": "",
+  "body_html_template_path": "real_estate.html",
+  "excel_path": "RealEstate_US_Master.xlsx",
+  "email_column": "Email",
+  "extra_columns": [
+    "Name",
+    "Address",
+    "Website"
+  ],
+  "batch_size": 300,
+  "delay_seconds": 60,
+  "attachments": [],
+  "sent_log_path": "sent_emails_real_estate.txt",
+  "state_path": "email_state_real_estate.json"
+}

@@ -1,0 +1,9 @@
+{
+  "last_sent_at": "2026-10-02 12:07:33",
+  "last_sent_index": 2294,
+  "last_batch": 76,
+  "daily_stats_date": "2026-10-02",
+  "smtp_sent_date": "2026-10-02",
+  "smtp_sent_today": 27,
+  "brevo_sent_today": 22
+}

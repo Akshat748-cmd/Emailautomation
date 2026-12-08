@@ -1,0 +1,33 @@
+{
+  "mode": "hybrid",
+  "smtp_limit": 100,
+  "brevo_limit": 300,
+  "brevo_api_key": "YOUR_BREVO_API_KEY",
+  "smtp_host": "smtp.hostinger.com",
+  "smtp_port": 465,
+  "use_ssl": true,
+  "use_starttls": false,
+  "smtp_user": "success@appicsoftwares.in",
+  "smtp_password": "YOUR_SMTP_PASSWORD",
+  "from_email": "success@appicsoftwares.in",
+  "from_name": "Appic Softwares",
+  "reply_to": "success@appicsoftwares.in",
+  "subject": "Not another booking tool \u2014 built different, try it free",
+  "body": "",
+  "body_template_path": "campaigns/driving_schools/driving_school.txt",
+  "body_html": "",
+  "body_html_template_path": "",
+  "excel_path": "campaigns/driving_schools/master_australia_driving_schools 3.xlsx",
+  "email_column": "emails",
+  "extra_columns": [
+    "names",
+    "search_query",
+    "addresses"
+  ],
+  "batch_size": 400,
+  "smtp_delay_seconds": 60,
+  "brevo_delay_seconds": 60,
+  "attachments": [],
+  "sent_log_path": "campaigns/driving_schools/sent_emails_driving_schools.txt",
+  "state_path": "campaigns/driving_schools/email_state_driving_schools.json"
+}

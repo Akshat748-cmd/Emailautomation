@@ -1,0 +1,33 @@
+{
+  "mode": "hybrid",
+  "smtp_limit": 100,
+  "brevo_limit": 300,
+  "brevo_api_key": "YOUR_BREVO_API_KEY",
+  "smtp_host": "smtp.hostinger.com",
+  "smtp_port": 465,
+  "use_ssl": true,
+  "use_starttls": false,
+  "smtp_user": "success@appicsoftwares.in",
+  "smtp_password": "YOUR_SMTP_PASSWORD",
+  "from_email": "success@appicsoftwares.in",
+  "from_name": "Shubham",
+  "reply_to": "success@appicsoftwares.in",
+  "subject": "The Buyer Who Almost Said Yes...",
+  "body": "",
+  "body_template_path": "real_estate.txt",
+  "body_html": "",
+  "body_html_template_path": "real_estate.html",
+  "excel_path": "RealEstate_US_Master.xlsx",
+  "email_column": "Email",
+  "extra_columns": [
+    "Name",
+    "Address",
+    "Website"
+  ],
+  "batch_size": 400,
+  "smtp_delay_seconds": 60,
+  "brevo_delay_seconds": 60,
+  "attachments": [],
+  "sent_log_path": "sent_emails_real_estate.txt",
+  "state_path": "email_state_real_estate.json"
+}

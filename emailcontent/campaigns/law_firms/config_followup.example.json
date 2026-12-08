@@ -1,0 +1,27 @@
+{
+  "use_brevo": false,
+  "smtp_host": "smtp.hostinger.com",
+  "smtp_port": 465,
+  "use_ssl": true,
+  "use_starttls": false,
+  "smtp_user": "success@appicsoftwares.in",
+  "smtp_password": "YOUR_SMTP_PASSWORD",
+  "from_email": "success@appicsoftwares.in",
+  "from_name": "Appic Softwares",
+  "reply_to": "success@appicsoftwares.in",
+  "subject": "Following up: Law Firm Operations Platform - Feedback & Guidance",
+  "body": "",
+  "body_template_path": "followup_lawfirms.txt",
+  "body_html": "",
+  "body_html_template_path": "followup_lawfirms.html",
+  "excel_path": "../../clicked_reports/law_firms_clicks.xlsx",
+  "email_column": "Email",
+  "extra_columns": [
+    "Name"
+  ],
+  "batch_size": 100,
+  "delay_seconds": 60,
+  "attachments": [],
+  "sent_log_path": "sent_emails_followup_lawfirms.txt",
+  "state_path": "email_state_followup_lawfirms.json"
+}

@@ -1,0 +1,16 @@
+Hi {first_name},
+
+I was reading through {gym_name}'s Google reviews and noticed how many members specifically mentioned your clean facilities and super friendly staff.
+
+When a gym has 5-star reviews like yours, the biggest risk is that your staff gets bogged down by clunky software or manual check-ins instead of engaging with members.
+
+At Appic Softwares, we build lightweight custom gym tools with zero learning curve that handle check-ins and renewals automatically — keeping your team free to deliver that exact 5-star member experience.
+
+Here's a live demo you can explore:
+https://fitness-black-two.vercel.app/
+
+Worth a quick look, or are you completely set with your current tech setup?
+
+Best,
+Shubham
+Appic Softwares (https://www.appicsoftwares.com)

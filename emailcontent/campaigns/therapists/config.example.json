@@ -1,0 +1,37 @@
+{
+  "mode": "hybrid",
+  "smtp_limit": 100,
+  "brevo_limit": 300,
+  "brevo_api_key": "YOUR_BREVO_API_KEY",
+  "smtp_host": "smtp.hostinger.com",
+  "smtp_port": 465,
+  "use_ssl": true,
+  "use_starttls": false,
+  "smtp_user": "success@appicsoftwares.in",
+  "smtp_password": "YOUR_SMTP_PASSWORD",
+  "from_email": "success@appicsoftwares.in",
+  "from_name": "Appic Softwares",
+  "reply_to": "success@appicsoftwares.in",
+  "subject": "Your Thoughts on a New Platform for Therapists & Clinics",
+  "body": "",
+  "body_template_path": "therapists.txt",
+  "body_html": "",
+  "body_html_template_path": "",
+  "excel_path": "Therapists_US_Master.xlsx",
+  "email_column": "Email",
+  "extra_columns": [
+    "Name",
+    "Website",
+    "Phone",
+    "Address"
+  ],
+  "batch_size": 300,
+  "smtp_delay_seconds": 15,
+  "brevo_delay_seconds": 10,
+  "delay_seconds": 15,
+  "attachments": [
+    "TheraFlow_Client_Case_Study.pptx"
+  ],
+  "sent_log_path": "sent_emails_therapists.txt",
+  "state_path": "email_state_therapists.json"
+}
